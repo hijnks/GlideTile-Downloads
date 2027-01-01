@@ -13,7 +13,7 @@ This repository holds the downloads only. More at [hijnks.xyz](https://hijnks.xy
 GlideTile isn’t registered with Apple, so your Mac blocks it once.
 
 1. Open the downloaded file and drag GlideTile to Applications.
-2. Open GlideTile. When your Mac objects, click **Done**, not Move to Trash.
+2. Open GlideTile. Your Mac says “GlideTile.app” Not Opened. Click **Done**, not the blue Move to Trash button.
 3. In **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. The button is there for about an hour.
 
 ## Letting it move windows
